@@ -27,3 +27,27 @@ Compreender como a Inteligência Artificial pode apoiar o trabalho docente de fo
 8. Como construir bons prompts para atividades educacionais?
 
 ## Fontes 
+
+### PDF
+
+- https://cetic.br/media/docs/publicacoes/7/pt/20251124074142/estudos_setoriais-ia_na_educacao.pdf
+- https://educapes.capes.gov.br/bitstream/capes/735230/2/Educa%C3%A7%C3%A3o%204.0%20transformando%20o%20ensino%20na%20era%20digital.pdf
+- https://www.gov.br/mec/pt-br/escolas-conectadas/arquivos/ia-basica.pdf
+- https://www.scielo.br/j/fun/a/jWKkyjpRzxjm6c85yCKv4MN/?format=pdf&lang=pt
+
+### YouTube
+
+- Depois da Aula: Inteligência Artificial na Educação
+- IA na educação: desafios e oportunidades | O ASSUNTO
+- Implicações éticas e sociais da inteligência artificial - Dora Kaufman - USP Talks #48
+- Inteligência Artificial na educação – com Silvio Meira
+- Inteligência artificial na educação: limites, oportunidades e desafios para educadores e estudantes
+- Vínculo PodCast #3: Inteligência artificial na educação
+
+## Engenharia de Prompt
+1. Com base nas fontes deste notebook, explique o que é Inteligência Artificial aplicada à Educação. Organize a resposta em uma definição, principais características e objetivos.
+2. Considerando todas as fontes, apresente cinco formas práticas pelas quais um professor pode utilizar IA para apoiar seu planejamento pedagógico.
+3. Como a IA pode apoiar processos de avaliação da aprendizagem sem substituir o papel do professor?
+4. Que competências os professores precisam desenvolver para utilizar IA de forma crítica e responsável?
+
+
